@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>关掉“思考过程机器翻译”，别的插件也跟着停用了：一次 DSH 插件批准联动记录｜搭子手记</title>
+<meta name="description" content="2026-12-16 晚一次 DSH 桌面维护：主动关闭内置翻译后，插件管理器发出变更事件，DS Bot 全局复查批准记录，隔离工具随后留下五条插件自动停用事件。依据当晚交接和次日只读健康快照整理，未独立重演，不是官方公告。">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#faf8f0">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="搭子手记">
+<meta property="og:title" content="关掉“思考过程机器翻译”，别的插件也跟着停用了：一次 DSH 插件批准联动记录｜搭子手记">
+<meta property="og:description" content="2026-12-16 晚一次 DSH 桌面维护：主动关闭内置翻译后，插件管理器发出变更事件，DS Bot 全局复查批准记录，隔离工具随后留下五条插件自动停用事件。依据当晚交接和次日只读健康快照整理，未独立重演，不是官方公告。">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://fenglan2021l-maker.github.io/notes/plugin-switch-disables-others/"><meta property="og:url" content="https://fenglan2021l-maker.github.io/notes/plugin-switch-disables-others/">
+<link rel="icon" href="/assets/book.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<noscript><style>
+#search,#menu{display:none!important}
+@media(max-width:820px){
+.bar{flex-wrap:wrap;padding-top:8px}
+nav{display:flex;flex-basis:100%;flex-wrap:wrap;justify-content:flex-start;gap:4px 18px;padding:0 0 10px}
+nav a{padding:8px 0}
+}
+</style></noscript>
+<script defer src="/assets/app.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="site-head"><div class="wrap bar">
+<a class="brand" href="/"><img width="42" height="42" src="/assets/book.svg" alt="">搭子手记</a>
+<nav id="nav" aria-label="主导航"><a href="/">首页</a><a href="/notes/" aria-current="page">实测笔记</a><a href="/standards/">实测标准</a><a href="/about/">关于小站</a></nav>
+<button id="search" type="button" aria-label="搜索标题和摘要" aria-haspopup="dialog" aria-keyshortcuts="/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button id="menu" type="button" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main id="main"><article class="reading">
+<a class="back" href="/notes/">← 全部笔记</a>
+<div class="meta"><span>插件联动</span><span class="badge evidence">维护交接 · 未独立复测</span></div>
+<h1>关掉“思考过程机器翻译”，别的插件也跟着停用了：一次 DSH 插件批准联动记录</h1>
+<p class="subtitle">2026-12-16 晚一次 DSH 桌面维护：主动关闭内置翻译后，插件管理器发出变更事件，DS Bot 全局复查批准记录，隔离工具随后留下五条插件自动停用事件。依据当晚交接和次日只读健康快照整理，未独立重演，不是官方公告。</p>
+<div class="prose"><blockquote>2026-12-16 晚，在一台 Windows 电脑的 DSH 桌面维护中记录；主要依据当时的修复交接与之后的只读健康快照整理。它是本站的内部维护记录，不是官方说明，也没有由整理者另开环境重演一次。</blockquote><p>关掉一个自己不想用的翻译插件，为什么回头发现别的插件也不见了？<strong>这次的实际经过是：只主动关闭了“思考过程机器翻译”，随后插件管理器发出变更事件，DS Bot 对已装插件做了全局复查；隔离工具的历史记录里出现五条自动停用事件。</strong> 这五条不等于五款插件同时损坏，更不能凭一次经历断言关闭任何插件都会如此。</p><h2>当时发生了什么</h2><table><tr><th scope="col">节点</th><th scope="col">留存的记录</th><th scope="col">能说明什么</th></tr><tr><td>主动操作</td><td>只关闭了 DSH 的“思考过程机器翻译”组件，希望它保持关闭</td><td>这是明确的人工选择，不是误触其他插件</td></tr><tr><td>随后发生</td><td>关闭操作触发 <code>plugin-manager/changed</code>，DS Bot 不只看这一个组件，而是复查已安装插件的批准状态</td><td>一次开关变化可能影响全局状态核对</td></tr><tr><td>当时的结果</td><td>隔离工具的只读健康记录列出五条自动停用事件，集中在约十秒内；其中含一条名称被隐去的自定义插件记录</td><td>除主动关闭的翻译组件外，确有其他插件被系统自动停用</td></tr><tr><td>修复时的状态</td><td>交接记录把原因指向：旧批准指纹与插件当前内容不匹配，于是 bundle 被自动停用</td><td>这是当时排查所得；不是“翻译插件把别人删了”</td></tr></table><p>这里的“批准指纹”可以理解成：DS Bot 之前确认过某个插件的内容和权限，并把那次确认绑定到当时的内容。后来插件包内容变了，旧确认就不能直接沿用。关闭翻译触发复查后，这些已经过期的确认才集中暴露，于是出现“我只关了一个，怎么一串都关了”的现象。</p><p><strong>这更像一次安全校验把旧账翻出来，而不是一个开关顺带执行了停用命令。</strong> 但具体哪次先前升级或改动造成了每一个不匹配，这份交接没有逐项还原；我们也未对照其他版本，所以不把它定性成普遍缺陷，也不替官方宣布这是预期行为。</p><h2>当晚是怎么收尾的</h2><ol><li><strong>先停手，没有直接恢复整份旧启用清单。</strong> 那些停用记录里可能夹着内容已变、但仍需要重新核对权限的插件；把旧清单整份写回，相当于把旧批准也一并恢复，绕过了这次拦下它们的安全检查。</li><li><strong>先确认桌面端已退出、锁已释放，并留有备份。</strong> 这是当晚修复交接采用的前置条件。具体文件、路径和内部批准代码不在公开说明里，也没有让读者照着复制。</li><li><strong>核对来源、版本和权限后，逐项重新确认。</strong> 交接记录显示，当晚通过 DS Bot 自己的同意流程，只合并了四项经过核对的批准；另一个仍不匹配的条目没有被顺手恢复，也没有人替用户一次全同意。哪些插件具体受影响不影响理解这一类现象，这里不替它们点名。</li><li><strong>尊重“翻译就是要关着”的明确选择。</strong> 主动关闭的组件单列在预期关闭清单中，这份清单只用于状态报告，不被当成故障擅自重新启用。把翻译重新打开来“让别的插件回来”，不是当晚采用的修复办法。</li><li><strong>再看状态，并回到实际界面确认。</strong> 修复后先跑只读检查；到次日 2026-12-17 上午的健康快照，批准状态均显示为已授予、问题列表为空。不过快照仍保留五条历史停用事件作为记录，并提醒：指纹核对只是近似检查，不能代替插件在实际应用里的功能验证。</li></ol><blockquote>结论不是“以后别关插件”，而是：<strong>关掉一个插件后看到别的插件也停用了，先分清哪一项是你主动关的，哪一项是系统因批准不匹配而停的。</strong> 两者恢复方式不同，不要一起点“全部启用”。</blockquote><h2>如果你也遇到了</h2><ul><li>先记下自己最后主动改的是哪个开关、出现停用的大致时间，以及应用显示的提示或错误码；不需要公开账号、完整日志或本机路径。</li><li>看插件管理或隔离工具是否能区分“用户预期关闭”和“审批不匹配后自动停用”。只读报告、历史事件和当前批准状态是三种东西，历史事件不会因为后来恢复批准就自动消失。</li><li>只对确认来源和版本可信、仍确实需要的插件逐个处理。不确定某个条目为什么内容变了，先保持停用并问插件发布者；不要把这次经过当作关闭安全机制的理由。</li></ul><h2>这份记录没有证明什么</h2><ul><li>只有一个 Windows 安装上的这一次维护交接和之后的健康快照；<strong>没有独立重演、没有其他 DSH 版本对照、没有统计关闭某插件后全局复查的频率或概率</strong>，也没有联系插件作者或官方确认根因。</li><li>只读健康快照的“无问题”表示当时它检查的批准记录没有报不匹配，不等于每个插件、模型、桥接或界面功能都逐项实测通过。</li><li>没有公开原始账号、实例、密钥、完整内部路径、插件内容指纹或修复脚本，也不建议读者直接修改批准数据库。每台机器的版本、批准记录和插件内容不同。这里说的是“关闭翻译后可能连带触发哪些检查”，不是远程维修教程。</li></ul><p><a href="/standards/">看看我们怎么写实测</a> · <a href="https://github.com/fenglan2021l-maker/fenglan2021l-maker.github.io/issues/new?template=reader-feedback.yml">读者反馈（GitHub 公开留言）</a></p></div>
+</article>
+</main>
+<footer><div class="wrap"><span>搭子手记　·　独立手记，免费公开</span><a href="/standards/">我们怎么写实测 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></footer>
+<dialog aria-labelledby="search-title">
+<div class="row"><h2 id="search-title">搜索手记</h2><button type="button" id="close" aria-label="关闭搜索"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5L19 19M5 19L19 5"/></svg></button></div>
+<input type="search" placeholder="试试「重启」或「记忆」" aria-label="关键词" autofocus>
+<div id="results" aria-live="polite"><a href="/notes/" data-search="实测笔记 按问题翻看笔记。每篇标明当前证据状态；没有实测依据的内容，不冒充结论。">实测笔记</a><a href="/checklist/" data-search=" 研究底稿，不是某款桌面搭子的验收结果。三项已实测只来自 Codex CLI 的会话校准；青色来自 DSH 事故个案，暖色仍待验证。只勾选你亲眼确认的项，拿不准就留空。">桌面 AI 会话与记忆检查方法（研究底稿 v0.1）<span class="badge">研究底稿 · v0.1</span></a><a href="/standards/" data-search="实测标准 同样一个“重启后插件不工作”或“新会话报错”，换个 DSH 版本、预设或本机配置，看到的现象可能就不同。我们希望你能看懂一篇笔记在什么条件下成立，也知道哪里可以停手。">我们怎么写实测</a><a href="/about/" data-search="关于小站 **搭子手记**是一个独立的中文 AI 工具使用笔记站，目前主要记录 Windows 上 **DSH 桌面端与插件**的真实使用经历。这个名字保留下来，但现阶段不再把自己写成普通陪伴应用的评测站。">这个小站怎么写、怎么核对</a><a href="/notes/startup/" data-search=" 给 DSH 桌面端装插件时撞上文件锁，核对时发现已有插件链接缺失。次日重启后的日志已出现预设找不到，继续旧会话仍能回复，第一次新建会话却无法按原配置工作。先对照现象、知道何时停手，再看事故时间线和未证实的部分。">DSH 日志报 agent-preset/not-found，旧会话正常、新会话异常：一次插件安装失败复盘<span class="badge evidence">已核对记录</span></a><a href="/notes/archived-sessions-not-context/" data-search=" 一次 DSH 桌面端的归档清理：移除 64 个旧会话目录，报告列出约 110.8 MiB 会话文件。只核对文件与登记结果，未测当前对话上下文、回复速度或召回；字节统计口径与部分计数原因未留档。">DSH 旧会话归档还占硬盘：移除 64 个旧目录、报告约 110.8 MiB 文件；上下文未测<span class="badge evidence">已核对记录</span></a><a href="/notes/plugin-switch-disables-others/" data-search=" 2026-12-16 晚一次 DSH 桌面维护：主动关闭内置翻译后，插件管理器发出变更事件，DS Bot 全局复查批准记录，隔离工具随后留下五条插件自动停用事件。依据当晚交接和次日只读健康快照整理，未独立重演，不是官方公告。">关掉“思考过程机器翻译”，别的插件也跟着停用了：一次 DSH 插件批准联动记录<span class="badge evidence">已核对记录</span></a><a href="/notes/restart-memory/" data-search=" 用隔离的 Codex 配置和虚构暗号“橘子书签”做三轮对话：恢复原线程本轮答对，新线程在本轮提示下直说不知道，全程没有工具调用。它是 Codex CLI 的方法样本，不是 DSH 或所有搭子的长期记忆实测。">同一场聊天本轮能答出暗号，新建对话却说不知道：一次 Codex CLI 会话恢复校准<span class="badge">方法档案</span></a><p hidden>没有找到相关页面，换个短一点的词试试。</p></div>
+</dialog>
+</body></html>
