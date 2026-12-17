@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fenglan2021l-maker.github.io/sitemap.xml
