@@ -1,5 +1,5 @@
+---
 name: 读者反馈
-about: 读完 DSH 排障笔记后，告诉站长它有没有帮到你。只写脱敏的版本、现象和阅读结果。
 description: 只收集脱敏的阅读反馈，不要粘贴日志、密钥、账号或私人聊天。
 title: "[读者反馈] "
 body:
@@ -67,3 +67,4 @@ body:
       options:
         - label: 我知道这是公开 issue，提交后内容与 GitHub 账号会公开；上面没有写日志、密钥、账号或私人信息。
           required: true
+---
