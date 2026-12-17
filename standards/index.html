@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我们怎么写实测｜搭子手记</title>
+<meta name="description" content="同样一个“重启后插件不工作”或“新会话报错”，换个 DSH 版本、预设或本机配置，看到的现象可能就不同。我们希望你能看懂一篇笔记在什么条件下成立，也知道哪里可以停手。">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#faf8f0">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="搭子手记">
+<meta property="og:title" content="我们怎么写实测｜搭子手记">
+<meta property="og:description" content="同样一个“重启后插件不工作”或“新会话报错”，换个 DSH 版本、预设或本机配置，看到的现象可能就不同。我们希望你能看懂一篇笔记在什么条件下成立，也知道哪里可以停手。">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://fenglan2021l-maker.github.io/standards/"><meta property="og:url" content="https://fenglan2021l-maker.github.io/standards/">
+<link rel="icon" href="/assets/book.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<noscript><style>
+#search,#menu{display:none!important}
+@media(max-width:820px){
+.bar{flex-wrap:wrap;padding-top:8px}
+nav{display:flex;flex-basis:100%;flex-wrap:wrap;justify-content:flex-start;gap:4px 18px;padding:0 0 10px}
+nav a{padding:8px 0}
+}
+</style></noscript>
+<script defer src="/assets/app.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="site-head"><div class="wrap bar">
+<a class="brand" href="/"><img width="42" height="42" src="/assets/book.svg" alt="">搭子手记</a>
+<nav id="nav" aria-label="主导航"><a href="/">首页</a><a href="/notes/">实测笔记</a><a href="/standards/" aria-current="page">实测标准</a><a href="/about/">关于小站</a></nav>
+<button id="search" type="button" aria-label="搜索标题和摘要" aria-haspopup="dialog" aria-keyshortcuts="/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button id="menu" type="button" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main id="main"><article class="reading"><h1>我们怎么写实测</h1><div class="prose"><p>同样一个“重启后插件不工作”或“新会话报错”，换个 DSH 版本、预设或本机配置，看到的现象可能就不同。我们希望你能看懂一篇笔记在什么条件下成立，也知道哪里可以停手。</p><h2>一篇实测要交代什么</h2><ol><li><strong>环境与版本</strong>　写下测试日期、系统、应用、模型和相关插件版本。标明会影响结果的设置。</li><li><strong>起点与步骤</strong>　说明从哪里开始、改了什么、如何恢复。尽量一次只改一个条件。</li><li><strong>结果与证据</strong>　把实际看到的现象和原因猜测分开。没复现也写清楚，不把一次成功当成保证。</li><li><strong>局限与未知</strong>　标出没试过的系统、版本和例外。改动结论时，补上修订日期和理由。</li></ol><blockquote>标有“示例草稿”的内容只展示计划和记录格式。待实测、核对并去除隐私信息后，才会改为“已实测”。</blockquote><h2>私人内容留在自己手里</h2><p>用虚构的角色和测试消息。整理截图或日志时，移除密钥、账号、私人对话和本机路径。没有把握能处理干净的材料就不放。</p><h2>AI 帮忙整理，人来验证</h2><p>AI 可以帮忙归纳问题、整理文字。操作、观察、复核和发布判断由人完成。生成的回答和推测不能替代测试记录。</p><p><a href="/notes/">翻看实测笔记</a></p></div></article></main>
+<footer><div class="wrap"><span>搭子手记　·　独立手记，免费公开</span><a href="/standards/">我们怎么写实测 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></footer>
+<dialog aria-labelledby="search-title">
+<div class="row"><h2 id="search-title">搜索手记</h2><button type="button" id="close" aria-label="关闭搜索"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5L19 19M5 19L19 5"/></svg></button></div>
+<input type="search" placeholder="试试「重启」或「记忆」" aria-label="关键词" autofocus>
+<div id="results" aria-live="polite"><a href="/notes/" data-search="实测笔记 按问题翻看笔记。每篇标明当前证据状态；没有实测依据的内容，不冒充结论。">实测笔记</a><a href="/checklist/" data-search=" 研究底稿，不是某款桌面搭子的验收结果。三项已实测只来自 Codex CLI 的会话校准；青色来自 DSH 事故个案，暖色仍待验证。只勾选你亲眼确认的项，拿不准就留空。">桌面 AI 会话与记忆检查方法（研究底稿 v0.1）<span class="badge">研究底稿 · v0.1</span></a><a href="/standards/" data-search="实测标准 同样一个“重启后插件不工作”或“新会话报错”，换个 DSH 版本、预设或本机配置，看到的现象可能就不同。我们希望你能看懂一篇笔记在什么条件下成立，也知道哪里可以停手。">我们怎么写实测</a><a href="/about/" data-search="关于小站 **搭子手记**是一个独立的中文 AI 工具使用笔记站，目前主要记录 Windows 上 **DSH 桌面端与插件**的真实使用经历。这个名字保留下来，但现阶段不再把自己写成普通陪伴应用的评测站。">这个小站怎么写、怎么核对</a><a href="/notes/startup/" data-search=" 给 DSH 桌面端装插件时撞上文件锁，核对时发现已有插件链接缺失。次日重启后的日志已出现预设找不到，继续旧会话仍能回复，第一次新建会话却无法按原配置工作。先对照现象、知道何时停手，再看事故时间线和未证实的部分。">DSH 日志报 agent-preset/not-found，旧会话正常、新会话异常：一次插件安装失败复盘<span class="badge verified">已实测</span></a><a href="/notes/archived-sessions-not-context/" data-search=" 一次 DSH 桌面端的归档清理：64 个旧会话目录退场，约 110.8 MiB 空间回来。只确认文件与登记结果；没有测当前对话上下文、回复速度或召回。先分清四件事，再决定要不要清理。">DSH 旧会话归档还占硬盘：清理 64 个旧目录后，磁盘与上下文分别怎样<span class="badge verified">已实测</span></a><a href="/notes/restart-memory/" data-search=" 用隔离的 Codex 配置和虚构暗号“橘子书签”做三轮对话：恢复原线程答对，新线程直说不知道，全程没有工具调用。它测的是 Codex CLI，不是所有搭子。">同一场聊天还记得，新建对话就不知道：一次 Codex CLI 会话记忆实测<span class="badge">方法档案</span></a><p hidden>没有找到相关页面，换个短一点的词试试。</p></div>
+</dialog>
+</body></html>
