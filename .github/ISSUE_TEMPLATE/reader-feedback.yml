@@ -1,0 +1,69 @@
+name: 读者反馈
+about: 读完 DSH 排障笔记后，告诉站长它有没有帮到你。只写脱敏的版本、现象和阅读结果。
+description: 只收集脱敏的阅读反馈，不要粘贴日志、密钥、账号或私人聊天。
+title: "[读者反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢愿意读「搭子手记」。这个表单会作为**公开 issue** 发布，GitHub 会显示你的账号；不是匿名表单。只写脱敏的版本、现象和阅读感受。
+
+        **不要贴**完整日志、本机路径、账号、密钥、手机号、真实姓名、私人对话、截图原件或其他能认出你或他人的材料。只要描述读懂了什么、哪里仍不确定、有没有因此决定先停手。
+
+        这是给站长的读者反馈，不是官方技术支持，也不是实时客服；提交不等于站长会回复或替你修好。
+  - type: dropdown
+    id: reader_path
+    attributes:
+      label: 你是怎么读到这个站的？
+      options:
+        - 正在遇到 DSH 插件安装或新会话报错
+        - 想了解旧会话归档占不占空间
+        - 只是翻到，暂时没遇到这些问题
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: 可选：版本或系统的大致情况
+      description: 例如 Windows 11、某个 DSH 桌面端版本；不要填机器名、用户名或设备标识。
+  - type: dropdown
+    id: pages_read
+    attributes:
+      label: 主要读了哪篇？
+      options:
+        - DSH 插件安装报错与 agent-preset/not-found 复盘
+        - 旧会话归档清理的实测记录
+        - 研究方法档案或研究底稿
+        - 只看了首页或关于页
+        - 不止一篇
+    validations:
+      required: true
+  - type: dropdown
+    id: action_after_reading
+    attributes:
+      label: 读完后你实际做了什么？
+      options:
+        - 还没动手，只是了解了
+        - 因为边界提醒，先停手没有清理或重试
+        - 按自己的核对处理了，结果相似
+        - 按自己的核对处理了，但结果不同
+        - 发现文章有看不懂或可能不准确的地方
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: 哪一段帮到了你，或者你在哪里卡住？
+      description: 写下具体小节和原因就好；不要复制日志、私人聊天或带密钥的截图。
+      placeholder: 例如：“看到要先新建测试对话，发现自己的现象只在旧会话里正常，于是先没删插件。”
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy_ack
+    attributes:
+      label: 公开留言前确认
+      options:
+        - label: 我知道这是公开 issue，提交后内容与 GitHub 账号会公开；上面没有写日志、密钥、账号或私人信息。
+          required: true
